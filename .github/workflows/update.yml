@@ -40,6 +40,6 @@ jobs:
             printf '%s\n' "$COPR_CONFIG" > ~/.config/copr
             chmod 600 ~/.config/copr
           fi
-          find -name "update.sh" -execdir {} \;
+          find . -name update.sh -execdir ./update.sh \;
           # Everything without its own update.sh: plain tagged releases.
           scripts/update-tagged.sh
