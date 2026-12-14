@@ -13,6 +13,7 @@ ExcludeArch:    %{ix86}
 BuildRequires:  cmake
 BuildRequires:  gcc-c++
 BuildRequires:  mesa-libGLES-devel
+BuildRequires:  giflib-devel
 
 BuildRequires:  pkgconfig(cairo)
 BuildRequires:  pkgconfig(glesv2)
@@ -59,7 +60,7 @@ Development files for %{name}.
 %files
 %license LICENSE
 %doc README.md
-%{_libdir}/lib%{name}.so.5
+%{_libdir}/lib%{name}.so.7
 %{_libdir}/lib%{name}.so.%{version}
 
 %files devel
